@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "suman-dupe-scan"
+version = "0.1.0"
+description = "A read-only command-line tool for finding duplicate files by content."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Suman Kar"}]
+license = {file = "LICENSE"}
+
+[project.scripts]
+dupe-scan = "dupe_scan:main"
+
+[tool.setuptools]
+py-modules = ["dupe_scan"]
